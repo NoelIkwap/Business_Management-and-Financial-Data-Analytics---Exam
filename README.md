@@ -39,6 +39,6 @@ Kernel → Restart & Run All
 
 What the Notebook Does
 
-The notebook analyzes data from all six sheets in the workbook and automatically saves charts and figures in a folder named figures.
+The notebook analyzes data from all six sheets in the workbook and automatically saves charts and figures in a folder named images.
 
 
